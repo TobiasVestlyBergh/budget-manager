@@ -1,0 +1,6 @@
+currency,category,expenses,percentage
+EUR,housing,800.0,55.172413793103445
+EUR,food,350.0,24.137931034482758
+EUR,other,150.0,10.344827586206897
+EUR,transport,150.0,10.344827586206897
+USD,food,300.0,100.0

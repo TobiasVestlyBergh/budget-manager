@@ -1,0 +1,10 @@
+[
+  {
+    "id": "BAD1",
+    "date": "2026-10-05",
+    "kind": "expense",
+    "category": "food",
+    "amount": -200,
+    "currency": "EUR"
+  }
+]

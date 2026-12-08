@@ -1,0 +1,6 @@
+id,date,kind,category,amount,currency
+T201,2026-10-01,expense,food,50,EUR
+T201,2026-10-02,expense,transport,20,EUR
+T202,2026-02-30,expense,food,30,EUR
+T203,2026-11-05,expense,food,-50,EUR
+T204,2026-11-06,expense,food,abc,EUR

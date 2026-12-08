@@ -21,7 +21,11 @@ commands.add_parser("summary")
 
 args = parser.parse_args()
 path = "data/transactions.json"
-transactions = load_transactions(path)
+try:
+    transactions = load_transactions(path)
+except ValueError as error:
+    print(error)
+    raise SystemExit(1)
 
 if args.command == "add":
     transaction = create_transaction(
