@@ -2,7 +2,7 @@
 
 I used ChatGPT to help me understand the code, correct mistakes and explain things when I got stuck. It helped generate and improve parts of analysis.py, reports.py, validation.py, storage.py, test_analysis.py and test_validation.py. It also helped with the sample data and documentation.
 
-I worked on the project step by step and used AI especially when I got stuck. I worked with the code in VS Code, tested the commands, checked the results and made corrections when something did not work. I also made sure that the code followed the material from our classes.
+I worked on the project step by step and used AI especially when I got stuck. I worked with the code in VS Code, tested the commands, checked the results and made corrections when something did not work.
 
 ## Example 1 - Invalid Transactions
 
